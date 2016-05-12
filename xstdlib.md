@@ -1,9 +1,9 @@
 xstdlib consists of the following routines
 
-* bool [[xTest_Prime]](unsigned int i_uiI);
-* void		[[xrand_Set_Type]]([[XRAND_TYPE]] eType); // select random number generator
-* [[XRAND_TYPE]]	[[xrand_Get_Type]](void); // get random number generator type
-* unsigned int	[[xsrand]](unsigned int iSeed); //seed the random number generator
+* [[xTest_Prime]]: test if a number is a prime number
+* [[xrand_Set_Type]]: select random number generator
+* [[xrand_Get_Type]]: get random number generator type
+* [[xsrand]]: seed the random number generator
 * [[xrsrand]]: randomly seed the random number generator
 * [[xrand]]: generate a random number between -(XRANDMAX - 1) and (XRANDMAX - 1)
 * [[xrand_d]]: generate number between 0 and 1
