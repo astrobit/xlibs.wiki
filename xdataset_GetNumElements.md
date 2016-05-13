@@ -9,5 +9,5 @@ None
 # Output
 * (unsigned int): Number of rows in the dataset.
 
-# Error response
+# Fault response
 None
