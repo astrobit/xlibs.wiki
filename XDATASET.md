@@ -3,7 +3,7 @@ The following routines are available in xio
 ## Basic
 [[XDATASET|XDATASET_constructor]] (constructor)
 
-[[!XDATASET|XDATASET_destructor]] (destructor)
+[[~XDATASET|XDATASET_destructor]] (destructor)
 
 ## Size manipulation
 [[Allocate|xdataset_Allocate]]
