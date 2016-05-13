@@ -1,5 +1,5 @@
-*inline unsigned int GetNumElements(void) const
-*inline unsigned int GetNumRows(void) const
+* inline unsigned int GetNumElements(void) const
+* inline unsigned int GetNumRows(void) const
 
 Get the number of rows in the dataset.
 
