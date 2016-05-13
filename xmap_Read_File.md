@@ -18,4 +18,4 @@ The value may have any type.  Comment lines (lines starting with \#) are ignored
 None.
 
 # Fault response
-None.
+Output message to stderr if unable to open the file. errno is not set.
