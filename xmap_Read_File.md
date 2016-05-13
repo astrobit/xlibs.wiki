@@ -7,7 +7,7 @@ Read from an ASCII file.  The file is expected to have a format like
     parameter3_name =parameter3_value
     parameter4_name=parameter4_value
     parameter5_name parameter5_value
-    \# comment
+    # comment
 
 The value may have any type.  Comment lines (lines starting with \#) are ignored. Parameter names must not contain spaces, but may contain numbers or special characters.
 
