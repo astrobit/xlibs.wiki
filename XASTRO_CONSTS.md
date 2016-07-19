@@ -1,6 +1,6 @@
 All constants are double precision, though few have uncertainties smaller than machine precision
 
-* k_dAU_cm - length of an AU in cm
+* <k_dAU_cm> - length of an AU in cm
 * k_dpc_cm - length of a parsec in cm
 * k_dMpc_cm - length of a Megaparsec in cm
 * k_dGpc_cm - length of a Gigaparsec in cm
