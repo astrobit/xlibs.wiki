@@ -39,3 +39,5 @@ All constants are double precision, though few have uncertainties smaller than m
 * `k_da0` = Bohr radius in cm
 * `k_dRy` - Rydberg in erg
 * `k_dRy_eV` - Rydberg in eV
+
+* [[xastro_consts_Use_FLASH_Constants|Use_FLASH_Constants]] - function to select the FLASH 4.1 values of the physical constants
