@@ -3,7 +3,7 @@ double XA_Planck_Photon_Flux(const double & i_dWavelength_cm, const void * i_lpv
 
 Computes the specific photon flux of a Planck blackbody by:
 
-N = 2 pi c / (lambda^4 (e^(hc /(k T)) - 1)
+N = 2 pi c / (lambda^4 (e^(hc /(k T)) - 1))
 
 where c = speed of light, lambda = wavelength, h = Planck constant, and k = Boltzmann constant. N is is units of [cm^-1 s^-1].
 
