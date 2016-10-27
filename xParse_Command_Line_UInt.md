@@ -6,6 +6,7 @@ Processes the command line paramters, for a specific option (specified by parame
 * `a.out --a= 1`
 * `a.out --a =1`
 * `a.out --a=1`
+
 where `a.out` is the program being run, `--a` is the command line option, and the value of `a` is 1.
 
 # Parameters
