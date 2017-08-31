@@ -15,7 +15,6 @@ The following routines are available in xdataset_improved
 
 ## Data manipulation
 * [[Get_Element|xdataset_improved_SetElement]]
-* [[GetElementArray|xdataset_improved_GetElementArray]]
 * [[Get_Element_Double|xdataset_improved_Get_Element_Double]]
 * [[Get_Element_Int|xdataset_improved_Get_Element_Int]]
 * [[Set_Element|xdataset_improved_Set_Element]]
