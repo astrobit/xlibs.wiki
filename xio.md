@@ -1,6 +1,6 @@
 xio consists of four classes:
 
-[[xdataset_improved]]: a matrix of any type data that does not require advance knowledge of data type; the data type is determined automatically based on content of each element / cell. Does not currently include MPI support or linear algebra operations. 
+[[xdataset_improved]]: a matrix of any type data that does not require advance knowledge of data type; the data type is determined automatically based on content of each element / cell. Does not currently include MPI support or linear algebra operations. Unlike xdataset and xdataset_advanced, xdataset_improved allows for rows of differing length. 
 
 [[XDATASET]]: a matrix of double precision values with routines for reading and saving to a file as well as transferring contents via MPI. linear algebra operations are not defined. Individual elements of the matrix may be empty.
 
