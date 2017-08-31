@@ -1,4 +1,4 @@
-xio consists of three classes:
+xio consists of four classes:
 
 [[xdataset_improved]]: a matrix of any type data that does not require advance knowledge of data type; the data type is determined automatically based on content of each element / cell. Does not currently include MPI support or linear algebra operations. 
 
