@@ -13,5 +13,28 @@ xlibs is broken into several individual libaries:
 
 [[xio]]: fixed record size databases (e.g. spreadsheet), convenient for working with data sets, can read data in many storage formats (.csv, whitespace separated values, etc.); parameter file (map) routines for free format parameter files.
 
+# Installation
+autotools and the autotools archive are required for installation.
+
+* `configscr` - this runs libtoolize, aclocal, automake, and autoconf
+* `./configure` (you may want to specify an installation path with `--prefix=/your/desired/path`)
+* `make`
+* `make install`
+
+The installation will attempt to identify if environment modules are present on your system. If the installation path is global ('/usr' or '/opt'), a modulefile will be placed in your global modulefile path (probably '/usr/share/Modules/modulefiles'). If it is a local installation (e.g. `~/xlibs-1.x.x`) and a `privatemodules` folder exists in your home directory, the modulefiles will be placed there.
+
+If you do not use modulefiles and install locally, you will probably want to add the following lines to your .bashrc or .cshrc
+
+`EXPORT PATH=$PATH:/your/install/path/bin`
+
+`EXPORT PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/your/install/path/lib/pkgconfig`
+
+`EXPORT LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/your/install/path/lib`
+
+(for .cshrc, use `setenv` as appopriate).
+
+
+
+
 
 
