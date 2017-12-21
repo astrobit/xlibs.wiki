@@ -42,7 +42,7 @@ The following constants are derived dependent on the fundamental constants
 * `k_da0` = Bohr radius in cm: h^2 / (4 pi^2 e^2 m_e)
 * `k_dRy` - Rydberg in erg: 2 pi^2 e^4 / h^2
 * `k_dRy_eV` - Rydberg in eV
-* `k_dRy_cmm11 - Rydberg in cm^{-1}
+* `k_dRy_cmm11` - Rydberg in cm^{-1}
 * `k_dH0` - WMAP 7 value of the Hubble expansion parameter in km/s/Mpc
 
 * [[Use_FLASH_Constants|xastro_consts_Use_FLASH_Constants]] - function to select the FLASH 4.1 values of the physical constants
