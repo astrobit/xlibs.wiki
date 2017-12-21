@@ -22,7 +22,7 @@ The fundamental constants have been measured experimentally or defined:
 * `k_dRsun` - radius of Sun in cm
 * `k_dAU_cm` - length of an AU in cm
 ## Derived constants
-The following constants are derived dependent on the fundamental constants
+The following constants are derived dependent on the fundamental constants:
 * `k_dpc_cm` - length of a parsec in cm : 64800 au / pi
 * `k_dMpc_cm` - length of a Megaparsec in cm : 10^6 pc
 * `k_dGpc_cm` - length of a Gigaparsec in cm: 10^9 pc
@@ -44,5 +44,7 @@ The following constants are derived dependent on the fundamental constants
 * `k_dRy_eV` - Rydberg in eV
 * `k_dRy_cmm11` - Rydberg in cm^{-1}
 * `k_dH0` - WMAP 7 value of the Hubble expansion parameter in km/s/Mpc
+
+## Methods
 
 * [[Use_FLASH_Constants|xastro_consts_Use_FLASH_Constants]] - function to select the FLASH 4.1 values of the physical constants
