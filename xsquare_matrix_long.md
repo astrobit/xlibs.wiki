@@ -1,22 +1,13 @@
 ## Public methods
-* [[constructor]]
-* [[destructor]]
-* [[Set_Size]] - set dimension of the matrix
-* [[Get_Size]] - get dimension of the matrix
-* [[size]] -- get dimension of the matrix, used for compatability with stl
-* [[Set]] -- set an element in the matrix
-* [[Get]] -- get an element from the matrix
-* [[GetColumn]] -- get an column vector from the matrix
-* [[Element_Add]] -- add a value to an element in the matrix
-* [[operator =]] -- copy operator
-* [[operator *= (matrix)]] -- multiply and copy operator
-* [[operator * (matrix)]] -- multiply operator
-* [[operator += (matrix)]] -- addition and copy operator
-* [[operator + (matrix)]] -- addition operator
-* [[operator -= (matrix)]] -- subtraction and copy operator
-* [[operator - (matrix)]] -- subtraction operator
-* [[operator *= (scalar)]] -- multiply and copy operator
-* [[operator * (scalar)]] -- multiply operator
+* [[constructor|xsquare_matrix_long::xsquare_matrix_long]]
+* [[destructor|xsquare_matrix_long::~xsquare_matrix_long]]
+* [[Set_Size|xsquare_matrix_long::Set_Size]] - set dimension of the matrix
+* [[Get_Size|xsquare_matrix_long::Get_Size]] - get dimension of the matrix
+* [[size|xsquare_matrix_long::size]] -- get dimension of the matrix, used for compatability with stl
+* [[Set|xsquare_matrix_long::Set]] -- set an element in the matrix
+* [[Get|xsquare_matrix_long::Get]] -- get an element from the matrix
+* [[GetColumn|xsquare_matrix_long::GetColumn]] -- get an column vector from the matrix
+* [[Element_Add|xsquare_matrix_long::Element_Add]] -- add a value to an element in the matrix
 * [[Identity]] -- load the identity matrix
 * [[Zero]] -- load zeroes to all element
 * [[Scale_Row]] -- multiply a row my a scalar
@@ -34,3 +25,16 @@
 * [[is_inf]] -- checks if any element is infinity
 * [[is_nan]] -- checks if any element is Not a Number (nan)
 * [[Get_Eigenvector]] -- gets an eigenvector of the matrix
+### Matrix operators
+* [[operator =|xsquare_matrix_long::operator =]] -- copy operator
+* [[operator *= (matrix)|xsquare_matrix_long::operator *= (matrix)]] -- multiply and copy operator
+* [[operator * (matrix)|xsquare_matrix_long::operator * (matrix)]] -- multiply operator
+* [[operator += (matrix)|xsquare_matrix_long::operator += (matrix)]] -- addition and copy operator
+* [[operator + (matrix)|xsquare_matrix_long::operator += (matrix)]] -- addition operator
+* [[operator -= (matrix)|xsquare_matrix_long::operator -= (matrix)]] -- subtraction and copy operator
+* [[operator - (matrix)|xsquare_matrix_long::operator - (matrix)]] -- subtraction operator
+### Vector operators
+* [[operator * (vector)|xsquare_matrix_long::operator * (vector)]] -- multiply operator
+### Scalar operators
+* [[operator *= (scalar)|xsquare_matrix_long::operator *= (scalar)]] -- multiply and copy operator
+* [[operator * (scalar)|xsquare_matrix_long::operator * (scalar)]] -- multiply operator
