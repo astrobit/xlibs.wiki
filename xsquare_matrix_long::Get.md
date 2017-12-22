@@ -1,4 +1,4 @@
-long double Get(size_t i_uiRow, size_t i_uiColumn)
+long double Get(size_t i_uiRow, size_t i_uiColumn) const
 
 Get the value of an element.
 
