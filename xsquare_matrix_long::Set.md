@@ -1,5 +1,5 @@
-1: void Set(size_t i_uiRow, size_t i_uiColumn, const long double &i_dValue)
-2: void Set(size_t i_uiColumn, const xvector_long &i_vColumn_Values)
+1. void Set(size_t i_uiRow, size_t i_uiColumn, const long double &i_dValue)
+2. void Set(size_t i_uiColumn, const xvector_long &i_vColumn_Values)
 
 Set an element (1) or column vector (2) of the matrix.
 
