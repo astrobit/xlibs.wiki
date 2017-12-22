@@ -1,30 +1,23 @@
 ## Public methods
 * [[constructor|xsquare_matrix_long::xsquare_matrix_long]]
 * [[destructor|xsquare_matrix_long::~xsquare_matrix_long]]
+### Sizing
 * [[Set_Size|xsquare_matrix_long::Set_Size]] - set dimension of the matrix
 * [[Get_Size|xsquare_matrix_long::Get_Size]] - get dimension of the matrix
 * [[size|xsquare_matrix_long::size]] -- get dimension of the matrix, used for compatability with stl
+### Element access
 * [[Set|xsquare_matrix_long::Set]] -- set an element in the matrix
 * [[Get|xsquare_matrix_long::Get]] -- get an element from the matrix
 * [[GetColumn|xsquare_matrix_long::GetColumn]] -- get an column vector from the matrix
 * [[Element_Add|xsquare_matrix_long::Element_Add]] -- add a value to an element in the matrix
+### Common matrix operations
 * [[Identity]] -- load the identity matrix
 * [[Zero]] -- load zeroes to all element
-* [[Scale_Row]] -- multiply a row my a scalar
-* [[Add_Rows]] -- add two rows of a matrix together
-* [[Swap_Rows]] -- swap the order of two rows in the matrix
-* [[Inverse_GJ]] -- matrix inverse using Gauss-Jordanian elimination
-* [[Back_Substituion]] -- perform back substitution
-* [[Forward_Substitution]] -- perform forward substitution
-* [[Solve_GEb]] -- Perform Gaussian elimination with back substitution
-* [[Perform_LU_Decomposition]] -- Generate L and U matrices for this matrix
-* [[Invert_LUD]] -- matrix inverse using LU decomposition method
-* [[Print]] -- print the matrix to file or console
 * [[Create_Rotation_Matrix]] -- creates a rotation matrix with the specified Euler angles
 * [[Transpose]] -- transpose the matrix
-* [[is_inf]] -- checks if any element is infinity
-* [[is_nan]] -- checks if any element is Not a Number (nan)
+* [[Invert_LUD]] -- matrix inverse using LU decomposition method
 * [[Get_Eigenvector]] -- gets an eigenvector of the matrix
+* [[Inverse_GJ]] -- matrix inverse using Gauss-Jordanian elimination
 ### Matrix operators
 * [[operator =|xsquare_matrix_long::operator =]] -- copy operator
 * [[operator *= (matrix)|xsquare_matrix_long::operator *= (matrix)]] -- multiply and copy operator
@@ -38,3 +31,17 @@
 ### Scalar operators
 * [[operator *= (scalar)|xsquare_matrix_long::operator *= (scalar)]] -- multiply and copy operator
 * [[operator * (scalar)|xsquare_matrix_long::operator * (scalar)]] -- multiply operator
+### Row operations
+* [[Scale_Row]] -- multiply a row my a scalar
+* [[Add_Rows]] -- add two rows of a matrix together
+* [[Swap_Rows]] -- swap the order of two rows in the matrix
+### Output
+* [[Print]] -- print the matrix to file or console
+### Testing
+* [[is_inf]] -- returns true if any element is infinity
+* [[is_nan]] -- returns true if any element is Not a Number (nan)
+### Other matrix / computational operations
+* [[Back_Substituion]] -- perform back substitution
+* [[Forward_Substitution]] -- perform forward substitution
+* [[Solve_GEb]] -- Perform Gaussian elimination with back substitution
+* [[Perform_LU_Decomposition]] -- Generate L and U matrices for this matrix
