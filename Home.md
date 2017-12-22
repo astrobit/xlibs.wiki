@@ -34,6 +34,8 @@ If you do not use modulefiles and install locally, you will probably want to add
 (for .cshrc, use `setenv` as appopriate).
 
 
+### Function Page Template
+[[Function Page Template]]
 
 
 
